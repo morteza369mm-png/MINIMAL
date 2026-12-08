@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Orbit</string>
+    <string name="orbit_logo">ORBIT</string>
+    <string name="orbit_tagline">TAP TO LAUNCH</string>
+    <string name="play">PLAY</string>
+    <string name="best_score_label">BEST</string>
+    <string name="score_label">SCORE</string>
+    <string name="game_over">GAME OVER</string>
+    <string name="new_best">NEW BEST</string>
+    <string name="retry">RETRY</string>
+    <string name="home">HOME</string>
+    <string name="paused">PAUSED</string>
+    <string name="resume">RESUME</string>
+    <string name="restart">RESTART</string>
+    <string name="cd_sound_on">Mute sound</string>
+    <string name="cd_sound_off">Unmute sound</string>
+    <string name="cd_pause">Pause game</string>
+    <string name="cd_game_canvas">Orbit gameplay canvas. Tap anywhere to shoot a dot.</string>
+    <string name="cd_menu_canvas">Rotating orbit animation</string>
+</resources>

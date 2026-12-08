@@ -1,0 +1,6 @@
+{
+  "name": "Orbit",
+  "description": "Minimalist black-and-white arcade game where you launch dots onto a rotating central circle without colliding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
